@@ -37,7 +37,12 @@ section{padding:clamp(64px,9vw,112px) 0}
 /* header */
 header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;gap:20px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+.logo span{display:grid;line-height:1.1}
+.logo small{font-size:13px;font-weight:400;color:var(--mute)}
+.btn{white-space:nowrap}
+@media(max-width:440px){nav{gap:10px}nav .btn{padding:0 12px}}
+@media(max-width:360px){nav .btn{display:none}}
 .links{display:flex;gap:22px;margin-left:auto}
 .links a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}
 .links a:hover{color:var(--ink)}
@@ -53,8 +58,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:
 .hero{padding:clamp(40px,7vw,96px) 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-.say{font-size:15px;color:var(--mute);margin-bottom:16px}
-.say b{color:var(--or-ink)}
 .lead{font-size:clamp(18px,2vw,20px);color:var(--mute)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .art{width:100%;max-width:480px;justify-self:center}
@@ -113,7 +116,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <nav class="wrap">
     <a class="logo" href="#top" aria-label="Ornj AI home">
       <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="13" fill="#ff6a00"/><path d="M16 4c2-3 6-3 7-2-1 3-4 4-7 2z" fill="currentColor"/></svg>
-      Ornj AI
+      <span>Ornj AI<small>pronounced “orange”</small></span>
     </a>
     <div class="links">
       <a href="#why">Why small</a>
@@ -131,7 +134,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="say"><b>Ornj AI</b> is pronounced “orange.”</p>
         <h1>Small language models that run on the computer you already have</h1>
         <p class="lead">Ornj AI trains compact open models for people who don't own expensive hardware. You can download them for free from Hugging Face and run them offline on a laptop, a phone or a Raspberry Pi.</p>
         <div class="ctas">
