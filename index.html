@@ -27,7 +27,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0 0 .5em}
-h1{font-size:clamp(40px,7vw,76px);font-weight:700;letter-spacing:-.02em}
+h1{font-size:clamp(36px,5.5vw,62px);font-weight:700;letter-spacing:-.02em}
 h2{font-size:clamp(30px,4.5vw,48px);font-weight:700;letter-spacing:-.01em}
 h3{font-size:21px;font-weight:500}
 p{margin:0 0 1em;max-width:62ch}
@@ -65,8 +65,7 @@ nav{display:flex;align-items:center;gap:24px;height:64px}
 /* band */
 .band{background:var(--or);color:#000;padding:28px 0}
 .band .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px 32px}
-.band b{display:block;font:700 30px "Space Grotesk",sans-serif;line-height:1.1}
-.band span{font-size:15px}
+.band p{margin:0;font:500 18px/1.4 "Space Grotesk",sans-serif}
 
 /* what */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
@@ -137,8 +136,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <div class="wrap">
       <div>
         <p class="say"><b>Ornj AI</b> · pronounced “orange”</p>
-        <h1>Big ideas. <span>Small models.</span></h1>
-        <p class="lead">Ornj AI builds tiny, open language models that run on the hardware you already own. No data center, no monster GPU, no monthly bill: just download and go.</p>
+        <h1>Small language models that run on the computer you already have</h1>
+        <p class="lead">Ornj AI trains compact open models for people who don't own expensive hardware. You can download them for free from Hugging Face and run them offline on a laptop, a phone or a Raspberry Pi.</p>
         <div class="ctas">
           <a class="btn hf" href="#" target="_blank" rel="noopener">Browse our models →</a>
           <a class="btn ghost" href="#what">What we do</a>
@@ -179,37 +178,37 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
   <div class="band">
     <div class="wrap">
-      <div><b>Small</b><span>Models sized for laptops, phones and old GPUs</span></div>
-      <div><b>Open</b><span>Weights published on Hugging Face</span></div>
-      <div><b>Local</b><span>Runs offline, so your data stays with you</span></div>
-      <div><b>Free</b><span>Download and use them, no account needed</span></div>
+      <p>Each model is sized to fit on laptops, phones and older graphics cards.</p>
+      <p>We publish the weights on Hugging Face so anyone can download them.</p>
+      <p>The models run offline, so your prompts stay on your device.</p>
+      <p>You don't need an account or a subscription to use them.</p>
     </div>
   </div>
 
   <section id="what">
     <div class="wrap">
-      <h2>AI shouldn't need a supercomputer</h2>
-      <p class="lead">Most AI models are built for racks of expensive hardware. We go the other way: we squeeze useful models down until they fit on everyday machines.</p>
+      <h2>AI models should work on ordinary computers</h2>
+      <p class="lead">Most popular AI models need racks of expensive graphics cards to run. We train smaller models that fit in a few gigabytes of memory, so a regular laptop can handle them.</p>
       <div class="grid">
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 14l6-6 4 4 6-6"/><path d="M14 6h6v6"/></svg></div>
-          <h3>Tiny by design</h3>
-          <p>We train and distill compact models that stay small from the start, not giant models crammed into a box.</p>
+          <h3>Small from the first training run</h3>
+          <p>We design and distill each model to stay compact, which keeps it fast on modest hardware.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
           <h3>Built for low-end hardware</h3>
-          <p>CPU-friendly and quantized so they run with modest RAM and no dedicated graphics card.</p>
+          <p>The models are quantized and tuned for CPUs, so they run with modest RAM and no dedicated graphics card.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
           <h3>Private and offline</h3>
-          <p>Everything runs on your own device. No API keys, no cloud, nothing leaves your machine.</p>
+          <p>Everything runs on your own device without API keys or a cloud connection.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
-          <h3>Easy to use</h3>
-          <p>Ready-to-run formats for popular tools like Transformers, llama.cpp, Ollama and LM Studio.</p>
+          <h3>Easy to set up</h3>
+          <p>Each release comes in formats that work with Transformers, llama.cpp, Ollama and LM Studio.</p>
         </div>
       </div>
     </div>
@@ -217,17 +216,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
   <section id="models" class="dark">
     <div class="wrap">
-      <h2>The lineup</h2>
-      <p>A family of models, each sized for a different kind of device. Pick the biggest one your hardware can handle.</p>
+      <h2>The planned model lineup</h2>
+      <p>We plan to release a family of models, each sized for a different kind of device. Pick the largest one your hardware can handle.</p>
       <div class="models" id="list"></div>
-      <p class="note">Planned lineup: names, sizes and release dates are placeholders until the first models ship.</p>
+      <p class="note">These names and sizes are placeholders until the first models are released.</p>
     </div>
   </section>
 
   <section id="runs">
     <div class="wrap">
-      <h2>Runs on what you've got</h2>
-      <p class="lead">If it can open a web browser, it can probably run one of our models.</p>
+      <h2>Our models run on the hardware you already have</h2>
+      <p class="lead">Our smallest models are meant to run on almost any computer made in the last ten years.</p>
       <div class="devices">
         <div class="dev"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M1 20h22"/></svg>Old laptops</div>
         <div class="dev"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Phones</div>
@@ -241,7 +240,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   <section id="start" style="padding-top:0">
     <div class="wrap split">
       <div>
-        <h2>Up and running in a minute</h2>
+        <h2>Get a model running in a few minutes</h2>
         <p class="lead">Grab a model from Hugging Face and run it with a few lines of Python, or load it into Ollama or LM Studio.</p>
         <a class="btn hf" href="#" target="_blank" rel="noopener">Go to Hugging Face →</a>
       </div>
@@ -249,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <div class="top"><span>quickstart.py</span><button type="button" id="copy">Copy</button></div>
 <pre id="snippet"><span class="k">from</span> transformers <span class="k">import</span> pipeline
 
-<span class="c"># Example model name. Swap in any Ornj AI model</span>
+<span class="c"># This is an example name; use any Ornj AI model here</span>
 chat = pipeline(<span class="s">"text-generation"</span>,
                 model=<span class="s">"ornj-ai/pip-mini"</span>)
 
@@ -262,8 +261,8 @@ print(out[<span class="k">0</span>][<span class="s">"generated_text"</span>])</p
 
   <section class="cta">
     <div class="wrap">
-      <h2>Follow along on Hugging Face</h2>
-      <p>New small models are on the way. Follow us to get them the day they drop.</p>
+      <h2>Follow Ornj AI on Hugging Face</h2>
+      <p>We're working on our first models now. Follow us on Hugging Face to see each one when it's released.</p>
       <a class="btn hf" href="#" target="_blank" rel="noopener">Visit Ornj AI on Hugging Face</a>
     </div>
   </section>
@@ -282,10 +281,10 @@ print(out[<span class="k">0</span>][<span class="s">"generated_text"</span>])</p
   const HF_URL = "https://huggingface.co/";
 
   const models = [
-    { name: "Pip",      size: "~100M params", ram: "Runs in ~0.5 GB RAM", desc: "Ultra-light. Phones, Raspberry Pi and simple tasks.", pct: 8 },
-    { name: "Pip Mini", size: "~500M params", ram: "Runs in ~1 GB RAM",   desc: "Everyday chat and writing help on any laptop.",       pct: 25 },
-    { name: "Segment",  size: "~1.5B params", ram: "Runs in ~2 GB RAM",   desc: "Smarter answers, still fine on CPU only.",             pct: 55 },
-    { name: "Zest",     size: "~3B params",   ram: "Runs in ~4 GB RAM",   desc: "Our largest. Best with a budget GPU or 8 GB+ RAM.",    pct: 100 }
+    { name: "Pip",      size: "~100M params", ram: "Runs in ~0.5 GB RAM", desc: "Our lightest model, meant for phones, a Raspberry Pi and simple tasks.", pct: 8 },
+    { name: "Pip Mini", size: "~500M params", ram: "Runs in ~1 GB RAM",   desc: "It handles everyday chat and writing help on any laptop.",       pct: 25 },
+    { name: "Segment",  size: "~1.5B params", ram: "Runs in ~2 GB RAM",   desc: "It gives better answers and still runs well on a CPU.",             pct: 55 },
+    { name: "Zest",     size: "~3B params",   ram: "Runs in ~4 GB RAM",   desc: "Our largest model works best with a budget GPU or 8 GB of RAM.",    pct: 100 }
   ];
 
   document.getElementById("list").innerHTML = models.map(m => `
