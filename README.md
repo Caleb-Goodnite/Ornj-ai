@@ -1,4 +1,4 @@
-# Ornje AI
+# Ornj AI
 
 Static landing page. No build step: Vercel serves `index.html` as is.
 
